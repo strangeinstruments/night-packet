@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.brack-6/night-packet",
+  "title": "The Night Packet",
+  "description": "Offline agent field checks, evidence-linked dispatches and raw JSON inspection via local stdio.",
+  "version": "1.1.0",
+  "repository": {"url": "https://github.com/strangeinstruments/night-packet", "source": "github"},
+  "websiteUrl": "https://github.com/strangeinstruments/night-packet#readme"
+}
