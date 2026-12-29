@@ -3,7 +3,7 @@
   "name": "io.github.brack-6/night-packet",
   "title": "The Night Packet",
   "description": "Offline agent field checks, evidence-linked dispatches and raw JSON inspection via local stdio.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "repository": {"url": "https://github.com/strangeinstruments/night-packet", "source": "github"},
   "websiteUrl": "https://github.com/strangeinstruments/night-packet#readme"
 }
