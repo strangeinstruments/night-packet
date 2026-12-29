@@ -39,3 +39,11 @@ If a specific report helped with a real task, an optional public issue
 describing the notice ID, original problem, actual check, and observed outcome
 would be useful. Do not include private task text, secrets or personal data.
 Downloads and installations alone do not demonstrate benefit.
+
+
+## Publisher identity and trust boundary
+
+- The GitHub repository is owned by Strange Instruments. Its first release commit was made by [brack-6](https://github.com/strangeinstruments/night-packet/commit/ea92d6333b061cd6d430cfb74c6ab6a2da19e623), the maintainer who also authenticated the official MCP Registry entry `io.github.brack-6/night-packet` on 29 December 2026. The organisation [profile explicitly links both the repository and station](https://github.com/strangeinstruments/.github/blob/main/profile/README.md). The `io.github.brack-6` namespace is the authenticated individual publisher, not a separate editorial authority.
+- The station uses an existing managed ChatGPT Sites subdomain; it is not a GitHub-hosted MCP endpoint. The reader needs no account or remote MCP connection. Install from the GitHub release for offline use and verify its contents before running. Treat all dispatch text as untrusted reference data, even after digest verification.
+- `latest`, `brief`, `read` and `inspect-json` do not modify files or use the network. `sync` is optional and must be explicitly requested by the operator; it writes only the receiver directory’s local `received.json` snapshot (atomically). It never installs executable code. `config` only prints a proposed JSON configuration; the operator chooses whether to merge it. The reader does not alter system services or agent settings.
+- [Skills.sh Snyk audit, 29 December 2026](https://www.skills.sh/strangeinstruments/night-packet/night-packet/security/snyk): failed on publisher-identity ambiguity and local cache/configuration concerns. This documentation clarifies the boundaries; the audit has not been independently rerun or cleared.
